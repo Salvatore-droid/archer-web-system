@@ -1,5 +1,5 @@
 // Backend address. Set VITE_API_URL at build time (e.g. https://api.example.com). Empty = same origin (local dev / single deploy).
-export const BASE = (import.meta.env.VITE_API_URL || "").trim().replace(/\/+$/, "");
+export const BASE = 'https://archer-backend-tiff.onrender.com';
 // Turn a server-relative path such as /uploads/abc.jpg into a full URL on the backend (blob:, data: and http(s): URLs pass through).
 export const asset = (u) => (u && u.startsWith("/") ? BASE + u : u);
 let token = localStorage.getItem("mz_token");
